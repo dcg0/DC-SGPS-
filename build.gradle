@@ -114,7 +114,7 @@ dependencies {
     implementation "com.fasterxml.jackson.datatype:jackson-datatype-jakarta-jsonp:$jacksonVersion"
     implementation "com.fasterxml.jackson.module:jackson-module-blackbird:$jacksonVersion"
     implementation "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:$jacksonVersion"
-    implementation "org.liquibase:liquibase-core:5.0.4"
+    implementation "org.liquibase:liquibase-core:5.0.5"
     implementation "org.apache.commons:commons-jexl3:3.7.0"
     implementation "org.jxls:jxls:$jxlsVersion"
     implementation "org.jxls:jxls-poi:$jxlsVersion"
