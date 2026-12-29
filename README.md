@@ -49,3 +49,4 @@ Para conectar tus dispositivos al servidor DC-SGPS, descarga e instala la aplica
 
 ---
 <p align="center">Desarrollado con 🚀 por DC Laboratory.</p>
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
